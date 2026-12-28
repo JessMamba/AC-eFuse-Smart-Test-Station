@@ -483,7 +483,6 @@ Final design-for-manufacturing and electrical safety reviews are required before
 - [x] Schematic design
 - [x] PCB placement and routing
 - [x] Schematic and PCB library preparation
-- [ ] Final component and safety review
 
 ## 17. Future Improvements
 
