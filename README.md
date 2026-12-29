@@ -346,7 +346,7 @@ The simulation work included:
 
 ### Hardware Fault Simulation
 
-![Hardware Fault Simulation](Images/Fault_Simulation.png)
+![Hardware Fault Simulation](Images/test.png)
 
 ### Precharge and Safety Logic Simulation
 
